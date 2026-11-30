@@ -1,0 +1,145 @@
+Caminhão Leve 3/4	Baú / Carroceria simples (VUC)
+5,5 a 7,0 km/l
+Caminhão Médio Toco	2 eixos	
+3,5 a 5,0 km/l
+Caminhão Pesado / Extrapesado	Truck (6x2) ou Bitruck (8x2)	
+2,2 a 3,2 km/l
+Carreta Articulada	Cavalo Mecânico + Semirreboque (3 eixos)	
+1,8 a 2,5 km/l
+Bitrem	7 a 9 eixos (Articulados duplos)	
+1,5 a 2,2 km/l
+
+preço do diesel: R$ 7,35 por litro
+preço do biodiesel: 5,25 por litro
+
+Diesel emite 2,6 kg/l de CO₂
+Biodiesel emite 0,8 kg/l de CO₂
+
+veiculo[1] = "Caminhão Leve 3/4	Baú / Carroceria simples (VUC)";
+veiculo[2] = "Caminhão Médio Toco 2 eixos";
+veiculo[3] = "Caminhão Pesado / Extrapesado Truck (6x2) ou Bitruck (8x2)";
+veiculo[4] = "Carreta Articulada Cavalo Mecânico + Semirreboque (3 eixos)";
+veiculo[5] = "Bitrem 7 a 9 eixos (Articulados duplos)";
+
+
+String[] veiculo = {
+    null, 
+    "Caminhão Leve 3/4 Baú / Carroceria simples (VUC)",        
+    "Caminhão Médio Toco 2 eixos",                               
+    "Caminhão Pesado / Extrapesado Truck (6x2) ou Bitruck (8x2)", 
+    "Carreta Articulada Cavalo Mecânico + Semirreboque (3 eixos)",
+    "Bitrem 7 a 9 eixos (Articulados duplos)"                     
+};
+
+// Importações Básicas \\
+import java.util.Scanner;
+
+public class Principal
+{
+    public static void main(String[] args)
+    {
+        // Variáveis \\
+        Scanner leia = new Scanner(System.in);
+        String pausa_entre_uma_fala_e_outra;
+        
+        String[] veiculo = 
+        {
+            null, 
+            "Caminhão Leve 3/4 Baú / Carroceria simples (VUC)",        
+            "Caminhão Médio Toco 2 eixos",                               
+            "Caminhão Pesado / Extrapesado Truck (6x2) ou Bitruck (8x2)", 
+            "Carreta Articulada Cavalo Mecânico + Semirreboque (3 eixos)",
+            "Bitrem 7 a 9 eixos (Articulados duplos)"                     
+        };
+        
+        Double[] consumo_de_diesel = 
+        {
+            null,
+            5.5,
+            3.5,
+            2.2,
+            1.8,
+            1.5
+        };
+        
+        // Adicionado o 'null' na posição 0 para alinhar com os outros arrays
+        Double[] consumo_de_biodiesel = 
+        {
+            null,
+            7.0,
+            5.0,
+            3.2,
+            2.5,
+            2.2
+        };
+        
+        // Preços fixados conforme o enunciado
+        double precoDieselPorLitro = 7.35;
+        double precoBiodieselPorLitro = 5.25;
+
+        Double[] poluicao = new Double[3];
+        Double[] custo = new Double[3]; // Array criado para calcular os custos em R$
+        Double distancia = 0.0;
+        
+        // Inicializado com -1 para que o laço 'while' aconteça pelo menos uma vez
+        int opcao = -1; 
+        
+        while (opcao != 0) 
+        {
+            System.out.println("\n================ ACME MOO-VERS ================");
+            System.out.println("Qual o seu veículo?");
+            System.out.println("1. Caminhão Leve 3/4 Baú / Carroceria simples (VUC)");
+            System.out.println("2. Caminhão Médio Toco 2 eixos");
+            System.out.println("3. Caminhão Pesado / Extrapesado Truck (6x2) ou Bitruck (8x2)");
+            System.out.println("4. Carreta Articulada Cavalo Mecânico + Semirreboque (3 eixos)");
+            System.out.println("5. Bitrem 7 a 9 eixos (Articulados duplos)");
+            System.out.println("0. Sair");
+            System.out.print("Escolha uma opção: ");
+            opcao = leia.nextInt();
+
+            // Se o usuário digitar 0, sai do laço imediatamente sem pedir distância
+            if (opcao == 0) {
+                System.out.println("Programa encerrado. Obrigado por dirigir conscientemente!");
+                break;
+            }
+
+            // Validação simples caso digite um número fora das opções
+            if (opcao < 1 || opcao > 5) {
+                System.out.println("Opção inválida! Tente novamente.");
+                continue;
+            }
+
+            System.out.print("Distância da viagem (km): ");
+            distancia = leia.nextDouble();
+
+            // Cálculos de Emissão de CO2 (Usa ponto '.' em vez de vírgula ',')
+            poluicao[1] = 2.6 * (distancia / consumo_de_diesel[opcao]);
+            poluicao[2] = 0.8 * (distancia / consumo_de_biodiesel[opcao]);
+
+            // Cálculos Financeiros (Consumo total * preço do combustível)
+            custo[1] = (distancia / consumo_de_diesel[opcao]) * precoDieselPorLitro;
+            custo[2] = (distancia / consumo_de_biodiesel[opcao]) * precoBiodieselPorLitro;
+
+            // Diferenças para demonstrar a redução de danos
+            double reducaoCO2 = poluicao[1] - poluicao[2];
+            double economiaDinheiro = custo[1] - custo[2];
+
+            // Saída de Dados Formatada
+            System.out.println("\n----------------- RESULTADO CO2 -----------------");
+            System.out.printf(" Veículo escolhido: %s\n", veiculo[opcao]);
+            System.out.printf(" Diesel Comum:     %.2f Kg de CO₂ | Custo: R$ %.2f\n", poluicao[1], custo[1]);
+            System.out.printf(" Biodiesel:        %.2f Kg de CO₂ | Custo: R$ %.2f\n", poluicao[2], custo[2]);
+            System.out.println("-------------------------------------------------");
+            System.out.printf(" 🌱 REDUÇÃO DE DANOS: Você evitou a emissão de %.2f Kg de CO₂!\n", reducaoCO2);
+            System.out.printf(" 💰 ECONOMIA EXTRA:   Sua empresa economizou R$ %.2f nesta viagem.\n", economiaDinheiro);
+            System.out.println("=================================================");
+
+            // Limpeza do buffer do Scanner e pausa
+            leia.nextLine(); 
+            System.out.println("\nPressione ENTER para realizar uma nova simulação...");
+            pausa_entre_uma_fala_e_outra = leia.nextLine();
+        }
+        
+        leia.close();
+    }
+}

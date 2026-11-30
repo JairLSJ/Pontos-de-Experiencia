@@ -1,0 +1,38 @@
+/* Contexto:
+Uma empresa de logística de MG quer conscientizar seus motoristas. Eles precisam de um programa onde o motorista digita a distância da viagem e o tipo de combustível do caminhão (Diesel ou Biodiesel). O programa deve calcular a quantidade de combustível gasta e o impacto ambiental em Kg de CO₂.
+
+Problematização: 
+O Diesel comum emite 2,6 Kg de CO₂ por litro enquanto o biodiesel emite apenas 0,8 Kg. Como criar um algoritmo que demostre matematicamente a redução de danos ao meio ambiente baseando apenas na distãncia percorrida no consumo do veículo?
+
+Exercitar:
+ - Entrada e saída de dados com mensagens claras ao Usuário.
+ - Expressões aritméticas de multiplicação e divisão.
+ - Manipulação e conversão de variáveis de ponto flutuante (double).
+
+                       _____________________________________________________
+                      |                                                     |
+             _______  |                                                     |
+            / _____ | |                       ACME MOO-VERS                 |
+           / /(__) || |                                                     |
+  ________/ / |OO| || |                                                     |
+ |         |-------|| |                                                     |
+(|         |     -.|| |_______________________                              |
+ |  ____   \       ||_________||____________  |             ____      ____  |
+/| / __ \   |______||     / __ \   / __ \   | |            / __ \    / __ \ |\
+\|| /  \ |_______________| /  \ |_| /  \ |__| |___________| /  \ |__| /  \|_|/
+   | () |                 | () |   | () |                  | () |    | () |
+    \__/                   \__/     \__/                    \__/      \__/
+
+
+Caminhão Leve 3/4
+5.5 a 7.0 km/L
+
+Caminhão Médio Toco
+4.0 a 5.5 km/L
+
+Caminhão Pesado Extrapesado
+2.5 a 3.5 km/L
+
+Carreta Articulada Bitrem
+2.0 a 2.5 km/L
+*/
