@@ -1,0 +1,299 @@
+/* Configurações Gerais e Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #0d0f1a;
+    color: #f1f5f9;
+    line-height: 1.6;
+}
+
+/* =========================================================
+   RECURSO 3: Menu que acompanha a página (position: sticky)
+   ========================================================= */
+.menu-principal {
+    position: sticky;
+    top: 0;
+    z-index: 1000; /* Mantém o menu acima dos demais elementos ao rolar */
+    background-color: rgba(13, 15, 26, 0.95);
+    border-bottom: 1px solid #2a2f4c;
+    padding: 16px 0;
+}
+
+.container-menu {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 1.4rem;
+    font-weight: 800;
+    letter-spacing: 2px;
+    color: #00f5d4;
+}
+
+.lista-links {
+    list-style: none;
+    display: flex;
+    gap: 24px;
+}
+
+.lista-links a {
+    color: #f1f5f9;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.95rem;
+    transition: color 0.2s;
+}
+
+.lista-links a:hover {
+    color: #ff2a85;
+}
+
+/* Seção Hero */
+.secao-hero {
+    max-width: 1100px;
+    margin: 40px auto 60px auto;
+    padding: 0 20px;
+    text-align: center;
+}
+
+.titulo-festival {
+    font-size: 3rem;
+    font-weight: 900;
+    letter-spacing: 3px;
+    background: linear-gradient(90deg, #00f5d4, #ff2a85);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 8px;
+}
+
+.data-local {
+    font-size: 1.15rem;
+    color: #cbd5e1;
+    margin-bottom: 28px;
+}
+
+/* =========================================================
+   RECURSO 1: Selo sobre a imagem (relative + absolute)
+   ========================================================= */
+.container-banner {
+    position: relative; /* Referência para o posicionamento absoluto do selo */
+    width: 100%;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.5);
+}
+
+.imagem-principal {
+    width: 100%;
+    height: 440px;
+    object-fit: cover;
+    display: block;
+}
+
+.selo-urgencia {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    background-color: #ff2a85;
+    color: #ffffff;
+    font-weight: 800;
+    font-size: 0.85rem;
+    letter-spacing: 1px;
+    padding: 10px 18px;
+    border-radius: 6px;
+    box-shadow: 0 4px 12px rgba(255, 42, 133, 0.5);
+}
+
+/* =========================================================
+   RECURSO 4: Destaque sobreposto (z-index)
+   ========================================================= */
+.destaque-sobreposto {
+    position: relative;
+    z-index: 10; /* Faz a faixa sobrepor a borda inferior da imagem acima */
+    margin: -24px auto 0 auto; /* Puxa o elemento para cima da imagem */
+    display: inline-block;
+    background-color: #00f5d4;
+    color: #0d0f1a;
+    font-weight: 900;
+    font-size: 0.95rem;
+    letter-spacing: 1.5px;
+    padding: 12px 28px;
+    border-radius: 50px;
+    box-shadow: 0 8px 20px rgba(0, 245, 212, 0.35);
+}
+
+/* Seções Gerais */
+.secao-conteudo {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 60px 20px;
+}
+
+.fundo-alternativo {
+    background-color: #15192b;
+    border-radius: 16px;
+}
+
+.titulo-secao {
+    font-size: 2rem;
+    margin-bottom: 30px;
+    border-left: 5px solid #ff2a85;
+    padding-left: 14px;
+}
+
+/* Cards de Atrações */
+.grade-atracoes {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 20px;
+}
+
+.card-atracao {
+    background-color: #181c30;
+    padding: 24px;
+    border-radius: 12px;
+    border: 1px solid #2a2f4c;
+}
+
+.dia-show {
+    display: inline-block;
+    font-size: 0.8rem;
+    color: #00f5d4;
+    font-weight: 700;
+    margin-bottom: 8px;
+    text-transform: uppercase;
+}
+
+.card-atracao h3 {
+    font-size: 1.35rem;
+    margin-bottom: 10px;
+}
+
+.card-atracao p {
+    color: #94a3b8;
+    font-size: 0.95rem;
+}
+
+/* Área de Informações e Regras */
+.grid-informacoes {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+}
+
+.box-info h3,
+.box-regras h3 {
+    color: #00f5d4;
+    margin-bottom: 14px;
+    font-size: 1.3rem;
+}
+
+.box-info p {
+    margin-bottom: 12px;
+    color: #cbd5e1;
+}
+
+/* =========================================================
+   RECURSO 5: Área com rolagem (overflow: auto)
+   ========================================================= */
+.caixa-rolagem {
+    height: 190px; /* Altura limitada menor que o conteúdo interno */
+    overflow: auto; /* Ativa barra de rolagem apenas quando necessário */
+    background-color: #0d0f1a;
+    border: 1px solid #2a2f4c;
+    border-radius: 8px;
+    padding: 16px;
+}
+
+.caixa-rolagem p {
+    font-size: 0.9rem;
+    color: #cbd5e1;
+    margin-bottom: 12px;
+}
+
+/* Seção de Ingressos */
+.grade-ingressos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 24px;
+}
+
+.card-ingresso {
+    background-color: #181c30;
+    padding: 30px;
+    border-radius: 12px;
+    border: 1px solid #2a2f4c;
+    text-align: center;
+}
+
+.destaque-vip {
+    border-color: #00f5d4;
+}
+
+.preco {
+    font-size: 2rem;
+    font-weight: 800;
+    color: #00f5d4;
+    margin: 12px 0;
+}
+
+.botao-card {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 24px;
+    background-color: #2a2f4c;
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: 600;
+}
+
+.botao-card:hover {
+    background-color: #ff2a85;
+}
+
+/* Rodapé */
+.rodape {
+    text-align: center;
+    padding: 30px 20px 80px 20px;
+    color: #64748b;
+    font-size: 0.9rem;
+    border-top: 1px solid #1e2338;
+}
+
+/* =========================================================
+   RECURSO 2: Botão fixo (position: fixed + bottom + right)
+   ========================================================= */
+.botao-fixo {
+    position: fixed;
+    bottom: 24px;
+    right: 24px;
+    z-index: 999;
+    background-color: #ff2a85;
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 800;
+    padding: 14px 26px;
+    border-radius: 50px;
+    box-shadow: 0 6px 20px rgba(255, 42, 133, 0.55);
+    transition: transform 0.2s, background-color 0.2s;
+}
+
+.botao-fixo:hover {
+    background-color: #e01e70;
+    transform: translateY(-2px);
+}

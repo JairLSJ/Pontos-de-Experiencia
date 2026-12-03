@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Festival do "SILÊNCIO!!!" 2026</title>
+    <!-- Ligação com o CSS externo -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- RECURSO 3: Menu que acompanha a página (position: sticky) -->
+    <header class="menu-principal">
+        <div class="container-menu">
+            <span class="logo">SILÊNCIO!!!</span>
+            <nav>
+                <ul class="lista-links">
+                    <li><a href="#inicio">Início</a></li>
+                    <li><a href="#atracoes">Atrações</a></li>
+                    <li><a href="#informacoes">Informações</a></li>
+                    <li><a href="#ingressos">Ingressos</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Seção Principal / Hero -->
+    <section id="inicio" class="secao-hero">
+        <div class="cabecalho-festival">
+            <h1 class="titulo-festival">FESTIVAL DO "SILÊNCIO!!!"</h1>
+            <p class="data-local">31 de Dezembro • Parque das Mangabeiras, Belo Horizonte - MG</p>
+        </div>
+
+        <!-- RECURSO 1: Selo sobre a imagem (relative + absolute + top + right) -->
+        <div class="container-banner">
+            <img src="Festival do Silêncio.avif" alt="Silêncio!!!" class="imagem-principal">
+            <span class="selo-urgencia">ÚLTIMOS INGRESSOS</span>
+        </div>
+
+        <!-- RECURSO 4: Destaque sobreposto (z-index) -->
+        <div class="destaque-sobreposto">
+            EDIÇÃO ESPECIAL 2026 • 10 ANOS SEM BARULHO
+        </div>
+    </section>
+
+    <!-- Seção de Atrações (Pelo menos 3 atrações) -->
+    <section id="atracoes" class="secao-conteudo">
+        <h2 class="titulo-secao">Line-up Oficial</h2>
+        <div class="grade-atracoes">
+            <article class="card-atracao">
+                <span class="dia-show">Sábado • Palco Solar</span>
+                <h3>Aurora Synth</h3>
+                <p>Show inédito da turnê mundial de synth-pop e música eletrônica experimental.</p>
+            </article>
+
+            <article class="card-atracao">
+                <span class="dia-show">Sábado • Palco Lunar</span>
+                <h3>Os Mudinhos</h3>
+                <p>O melhor do indie rock nacional com participações especiais e espetáculo visual.</p>
+            </article>
+
+            <article class="card-atracao">
+                <span class="dia-show">Domingo • Palco Solar</span>
+                <h3>DJ Calado & Orquestra de Sinais</h3>
+                <p>Fusão explosiva entre batidas eletrônicas e instrumentos clássicos ao vivo.</p>
+            </article>
+
+            <article class="card-atracao">
+                <span class="dia-show">Domingo • Palco Lunar</span>
+                <h3>Vibe Coletiva</h3>
+                <p>Groove, soul e ritmos brasileiros para encerrar o festival com energia máxima.</p>
+            </article>
+        </div>
+    </section>
+
+    <!-- Seção de Informações e Regras -->
+    <section id="informacoes" class="secao-conteudo fundo-alternativo">
+        <h2 class="titulo-secao">Informações do Evento</h2>
+        
+        <div class="grid-informacoes">
+            <div class="box-info">
+                <h3>Localização & Horários</h3>
+                <p><strong>Abertura dos portões:</strong> 14h00 em ambos os dias.</p>
+                <p><strong>Endereço:</strong> Av. José do Patrocínio Pontes, 580 - Mangabeiras.</p>
+                <p><strong>Classificação etária:</strong> 16 anos. Menores de 16 apenas acompanhados pelos pais ou responsável legal.</p>
+                <p><strong>Estrutura:</strong> Praça de alimentação gourmet, pontos de hidratação gratuita, guarda-volumes e acessibilidade completa.</p>
+            </div>
+
+            <!-- RECURSO 5: Área com rolagem (overflow: auto) -->
+            <div class="box-regras">
+                <h3>Regras do Evento</h3>
+                <div class="caixa-rolagem">
+                    <p><strong>1. Documentação Obrigatória:</strong> É indispensável a apresentação de documento oficial com foto (RG, CNH ou Passaporte) na entrada do evento, juntamente com o ingresso digital ou impresso.</p>
+                    <p><strong>2. Itens Proibidos:</strong> Não será permitida a entrada com garrafas rígidas, latas, objetos cortantes ou perfurantes, guarda-chuvas com ponta, bastões de selfie, drones, câmeras profissionais com lentes intercambiáveis, substâncias ilícitas e fogos de artifício.</p>
+                    <p><strong>3. Itens Permitidos:</strong> Óculos escuros, protetor solar em creme, capa de chuva, mochila pequena (até 30cm), carregador portátil (power bank) e garrafa plástica flexível vazia para uso nos bebedouros.</p>
+                    <p><strong>4. Política de Reentrada:</strong> Não será permitida a saída e reentrada no recinto do festival com o mesmo ingresso no mesmo dia.</p>
+                    <p><strong>5. Meia-Entrada:</strong> Beneficiários da meia-entrada devem comprovar o direito no acesso ao evento mediante carteira de estudante (CIE) válida ou documento previsto em lei.</p>
+                    <p><strong>6. Segurança e Saúde:</strong> O evento conta com posto médico avançado e brigadistas. Em caso de qualquer emergência, procure a equipe identificada com coletes laranjas.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção de Ingressos -->
+    <section id="ingressos" class="secao-conteudo">
+        <h2 class="titulo-secao">Setores e Lotes</h2>
+        <div class="grade-ingressos">
+            <div class="card-ingresso">
+                <h3>Pista Comum</h3>
+                <p class="preco">R$ 180,00</p>
+                <p>Acesso a todos os palcos e áreas de alimentação.</p>
+                <a href="#ingressos" class="botao-card">Selecionar</a>
+            </div>
+            <div class="card-ingresso destaque-vip">
+                <h3>Área VIP Neon</h3>
+                <p class="preco">R$ 340,00</p>
+                <p>Visão privilegiada, bares exclusivos e banheiros climatizados.</p>
+                <a href="#ingressos" class="botao-card">Selecionar</a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="rodape">
+        <p>© 2026 NeonPulse Festival. Todos os direitos reservados.</p>
+    </footer>
+
+    <!-- RECURSO 2: Botão fixo (position: fixed + bottom + right) -->
+    <a href="#ingressos" class="botao-fixo">Comprar ingresso</a>
+
+</body>
+</html>
