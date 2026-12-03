@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FitControl - Painel Administrativo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ETAPA 1: Estrutura principal com Flexbox (menu lateral + área principal) -->
+    <div class="layout-container">
+
+        <!-- ETAPA 2: Menu lateral -->
+        <aside class="menu-lateral">
+            <div class="marca-logo">FITCONTROL</div>
+            <nav class="navegacao-lateral">
+                <a href="#inicio" class="link-menu ativo">Início</a>
+                <a href="#alunos" class="link-menu">Alunos</a>
+                <a href="#treinos" class="link-menu">Treinos</a>
+                <a href="#horarios" class="link-menu">Horários</a>
+            </nav>
+        </aside>
+
+        <!-- Área principal de conteúdo -->
+        <main id="inicio" class="area-principal">
+
+            <!-- ETAPA 3: Cabeçalho -->
+            <header class="cabecalho-painel">
+                <div class="info-titulo">
+                    <h1>Painel da Academia</h1>
+                    <p>Bem-vindo ao FitControl</p>
+                </div>
+
+                <div class="info-usuario">
+                    <div class="texto-usuario">
+                        <span class="nome-usuario">Administrador</span>
+                        <span class="cargo-usuario">Gestão Geral</span>
+                    </div>
+                    <div class="avatar-usuario">AD</div>
+                </div>
+            </header>
+
+            <!-- ETAPA 4: Indicadores da academia -->
+            <section class="secao-indicadores" aria-label="Indicadores da academia">
+                <div class="card-indicador">
+                    <span class="titulo-indicador">Alunos ativos</span>
+                    <strong class="valor-indicador">120</strong>
+                </div>
+
+                <div class="card-indicador">
+                    <span class="titulo-indicador">Professores</span>
+                    <strong class="valor-indicador">08</strong>
+                </div>
+
+                <div class="card-indicador">
+                    <span class="titulo-indicador">Turmas</span>
+                    <strong class="valor-indicador">12</strong>
+                </div>
+
+                <div class="card-indicador">
+                    <span class="titulo-indicador">Modalidades</span>
+                    <strong class="valor-indicador">05</strong>
+                </div>
+            </section>
+
+            <!-- ETAPA 5: Horários das atividades -->
+            <section id="horarios" class="secao-horarios">
+                <h2>Horários de Hoje</h2>
+
+                <div class="lista-horarios">
+                    <div class="cabecalho-lista">
+                        <span class="col-horario">Horário</span>
+                        <span class="col-atividade">Atividade</span>
+                        <span class="col-local">Local</span>
+                    </div>
+
+                    <div class="linha-atividade">
+                        <span class="col-horario">08:00</span>
+                        <span class="col-atividade">Musculação</span>
+                        <span class="col-local">Sala 01</span>
+                    </div>
+
+                    <div class="linha-atividade">
+                        <span class="col-horario">10:00</span>
+                        <span class="col-atividade">Funcional</span>
+                        <span class="col-local">Sala 02</span>
+                    </div>
+
+                    <div class="linha-atividade">
+                        <span class="col-horario">14:00</span>
+                        <span class="col-atividade">Alongamento</span>
+                        <span class="col-local">Sala 03</span>
+                    </div>
+
+                    <div class="linha-atividade">
+                        <span class="col-horario">18:00</span>
+                        <span class="col-atividade">Spinning</span>
+                        <span class="col-local">Sala 02</span>
+                    </div>
+
+                    <div class="linha-atividade">
+                        <span class="col-horario">20:00</span>
+                        <span class="col-atividade">Musculação</span>
+                        <span class="col-local">Sala 01</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ETAPA 6: Rodapé -->
+            <footer class="rodape-painel">
+                <span>FitControl - Sistema de Academia</span>
+                <span>2026 - Todos os direitos reservados</span>
+            </footer>
+
+        </main>
+    </div>
+
+</body>
+</html>

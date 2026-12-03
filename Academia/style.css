@@ -1,0 +1,254 @@
+/* Reset e configurações gerais */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f1f5f9;
+    color: #1e293b;
+}
+
+/* =========================================================
+   ETAPA 1: Estrutura principal (menu lateral + área principal)
+   ========================================================= */
+.layout-container {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* =========================================================
+   ETAPA 2: Menu lateral (cor diferente + links verticais)
+   ========================================================= */
+.menu-lateral {
+    width: 240px;
+    background-color: #0f172a;
+    color: #f8fafc;
+    padding: 28px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    flex-shrink: 0;
+}
+
+.marca-logo {
+    font-size: 1.35rem;
+    font-weight: 800;
+    letter-spacing: 2px;
+    color: #38bdf8;
+    padding-bottom: 16px;
+    border-bottom: 1px solid #1e293b;
+}
+
+.navegacao-lateral {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.link-menu {
+    color: #cbd5e1;
+    text-decoration: none;
+    padding: 12px 14px;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.link-menu:hover,
+.link-menu.ativo {
+    background-color: #1e293b;
+    color: #38bdf8;
+}
+
+/* Área principal à direita */
+.area-principal {
+    flex: 1;
+    padding: 28px 32px;
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+}
+
+/* =========================================================
+   ETAPA 3: Cabeçalho (lados opostos + coluna + círculo AD)
+   ========================================================= */
+.cabecalho-painel {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #ffffff;
+    padding: 20px 24px;
+    border-radius: 12px;
+    border: 1px solid #e2e8f0;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+.info-titulo h1 {
+    font-size: 1.6rem;
+    color: #0f172a;
+    margin-bottom: 4px;
+}
+
+.info-titulo p {
+    font-size: 0.95rem;
+    color: #64748b;
+}
+
+.info-usuario {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.texto-usuario {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+}
+
+.nome-usuario {
+    font-weight: 700;
+    color: #0f172a;
+    font-size: 0.95rem;
+}
+
+.cargo-usuario {
+    font-size: 0.8rem;
+    color: #64748b;
+}
+
+.avatar-usuario {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background-color: #0284c7;
+    color: #ffffff;
+    font-weight: 700;
+    font-size: 0.95rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+/* =========================================================
+   ETAPA 4: Indicadores da academia (horizontal + flex-wrap)
+   ========================================================= */
+.secao-indicadores {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.card-indicador {
+    flex: 1 1 200px;
+    background-color: #ffffff;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.titulo-indicador {
+    font-size: 0.9rem;
+    color: #64748b;
+    font-weight: 600;
+}
+
+.valor-indicador {
+    font-size: 2rem;
+    font-weight: 800;
+    color: #0f172a;
+}
+
+/* =========================================================
+   ETAPA 5: Horários das atividades (linhas com Flexbox)
+   ========================================================= */
+.secao-horarios {
+    background-color: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 24px;
+}
+
+.secao-horarios h2 {
+    font-size: 1.25rem;
+    color: #0f172a;
+    margin-bottom: 16px;
+}
+
+.lista-horarios {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.cabecalho-lista,
+.linha-atividade {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 16px;
+    border-radius: 8px;
+}
+
+.cabecalho-lista {
+    background-color: #e2e8f0;
+    font-weight: 700;
+    color: #334155;
+    font-size: 0.9rem;
+}
+
+.linha-atividade {
+    background-color: #f8fafc;
+    border: 1px solid #e2e8f0;
+}
+
+.linha-atividade:nth-child(odd) {
+    background-color: #f1f5f9;
+}
+
+.col-horario {
+    flex: 1;
+    text-align: left;
+    font-weight: 700;
+    color: #0284c7;
+}
+
+.col-atividade {
+    flex: 1;
+    text-align: center;
+    font-weight: 600;
+    color: #0f172a;
+}
+
+.col-local {
+    flex: 1;
+    text-align: right;
+    color: #475569;
+    font-weight: 600;
+}
+
+/* =========================================================
+   ETAPA 6: Rodapé (Flexbox nas extremidades)
+   ========================================================= */
+.rodape-painel {
+    margin-top: auto;
+    background-color: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    padding: 16px 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    font-size: 0.9rem;
+    color: #64748b;
+}
